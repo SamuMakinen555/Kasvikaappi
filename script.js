@@ -1,6 +1,5 @@
 // ThingSpeak-kanavan tiedot
 const CHANNEL_ID = "3615507";
-const READ_API_KEY = "DTP4SGQNPAMEVQY2";
 
 // Mittausten raja-arvot
 const MIN_TEMP = 20;
@@ -13,7 +12,7 @@ const MAX_HUMIDITY = 90;
 async function fetchData() {
     try {
         const url =
-            `https://api.thingspeak.com/channels/${CHANNEL_ID}/feeds.json?api_key=${READ_API_KEY}&results=20`;
+            `https://api.thingspeak.com/channels/${CHANNEL_ID}/feeds.json?results=20`;
 
         const response = await fetch(url);
 
