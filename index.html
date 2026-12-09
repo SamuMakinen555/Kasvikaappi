@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasvikaapin olosuhdeseuranta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Kasvikaapin olosuhdeseuranta</h1>
+        <p>Lämpötila ja ilmankosteus</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Nykyiset mittausarvot</h2>
+
+            <div class="measurements">
+
+                <div class="measurement-card">
+                    <h3>Lämpötila</h3>
+                    <p id="temperature" class="measurement-value">-- °C</p>
+                    <p>Sallittu vaihteluväli: 20-26 °C</p>
+                </div>
+
+                <div class="measurement-card">
+                    <h3>Ilmankosteus</h3>
+                    <p id="humidity" class="measurement-value">-- %</p>
+                    <p>Sallittu vaihteluväli: 70-90 %</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Tilanne tällä hetkellä</h2>
+            <div id="status-box" class="status-normal">
+                <p id="status">Odotetaan mittaustietoja...</p>
+                <p id="warning"></p>
+            </div>
+
+            <p id="last-update">
+                Viimeisin mittaus: ei vielä saatavilla
+            </p>
+        </section>
+
+
+        <section>
+            <h2>Mittaushistoria</h2>
+
+            <h3>Lämpötila</h3>
+            <div id="temperature-chart"></div>
+
+            <h3>Ilmankosteus</h3>
+            <div id="humidity-chart"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p></p>
+    </footer>
+    <script src="https://www.gstatic.com/charts/loader.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
